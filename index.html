@@ -8,12 +8,12 @@
       src="https://kit.fontawesome.com/948d46f94b.js"
       crossorigin="anonymous"
     ></script>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/import.css"/>
   </head>
   <body>
     <header>
       <div class="left">
-        <p>matyi</p>
+        <p class="matyi"><span>matyi</span></p>
       </div>
       <div class="right">
         <a href="#projects">Projects</a>
@@ -23,36 +23,48 @@
     </header>
 
     <section id="hero">
-      <p class="intro">Hello, I'm Matyi</p>
+      <div class="hero-container">
+        <p class="intro">Hello, I'm <span class="name">Matyi</span></p>
 
-      <p class="skills"></p>
+        <p class="skills">I am <span class="skills-changing"></span></p>
 
-      <p class="desc">
-        I am learning to be a Web Developer (Full-stack maybe?)
-      </p>
+        <p class="desc">
+          Currently no plan on what to do in the future. 
+        </p>
+      </div>
     </section>
 
     <section id="projects">
-      <div class="carousel">
+      <div class="carousel" mask>
         <div class="card">
-          <img src="" alt="" />
-          <p class="card-title">portfolio</p>
-          <p class="card-desc">This portfolio for stardance</p>
+          <img src="img/portfolio_prev.png" alt="hc.matyi.top" draggable="false"/>
+          <h2 class="card-title"><a href="https://hc.matyi.top">hc.matyi.top</a></h2>
+          <div>
+            <p class="card-desc">This is the website you're currently on. I got the motivation to do it because of stardance.</p>
+            <a href="hc.matyi.top" class="vst-btn">visit</a>
+          </div>
         </div>
         <div class="card">
-          <img src="" alt="" />
-          <p class="card-title">matyi.top</p>
-          <p class="card-desc">A site for my school stuff</p>
+          <img src="/img/matyitop_prev.png" alt="matyi.top" draggable="false"/>
+          <h2 class="card-title"><a href="https://matyi.top">matyi.top</a></h2>
+          <div>
+            <p class="card-desc">A site for my school stuff. I recently added a login page to it, but it is easily skippable.</p>
+            <a href="matyi.top" class="vst-btn">visit</a>
+          </div>
         </div>
         <div class="card">
-          <img src="" alt="" />
-          <p class="card-title">Coming soon...</p>
-          <p class="card-desc">Coming soon...</p>
+          <img src="img/cmgsn.png" alt="" draggable="false"/>
+          <h2 class="card-title">Coming soon...</h2>
+          <div>
+            <p class="card-desc">Coming soon...</p>
+          </div>
         </div>
         <div class="card">
-          <img src="" alt="" />
-          <p class="card-title">Coming soon...</p>
-          <p class="card-desc">Coming soon...</p>
+          <img src="img/cmgsn.png" alt="" draggable="false"/>
+          <h2 class="card-title">Coming soon...</h2>
+          <div>
+            <p class="card-desc">Coming soon...</p>
+          </div>
         </div>
       </div>
     </section>
@@ -112,5 +124,8 @@
         </div>
       </div>
     </section>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/changing-text.js"></script>
+    <script src="js/car-grab.js"></script>
   </body>
 </html>
