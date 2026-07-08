@@ -33,7 +33,7 @@ personal-website/
 - But you can drag the carousel! 😁
 
 ## AI Usage (Claude)
-- Fixing making the carousel grabbable 
+- Making the carousel grabbable 
 - Fixing a a minor error in the self-writing text's code at the hero section
 ## Contact
 - Email: csokika6969@gmail.com
