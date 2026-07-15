@@ -12,9 +12,12 @@ A personal portfolio showcasing my projects, skills, and experience. This is the
 
 ## Project structure
 personal-website/  
-├── carousel-layout.png  
+├── .vscode/  
+│   └── settings.json  
 ├── css/  
+│   ├── about.css  
 │   ├── body.css  
+│   ├── contact.css  
 │   ├── header.css  
 │   ├── hero.css  
 │   ├── import.css  
@@ -24,9 +27,11 @@ personal-website/
 │   ├── matyitop_prev.png  
 │   └── portfolio_prev.png  
 ├── index.html  
-└── js/  
-		├── car-grab.js  
-    └── changing-text.js  
+├── js/  
+│   ├── car-grab.js  
+│   ├── changing-text.js  
+│   └── dc.js  
+└── README.md  
 
 ## Features
 - Not much tbh, just a basic website
